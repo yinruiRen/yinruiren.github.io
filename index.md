@@ -13,7 +13,7 @@ layout: default
       Yinruiren (任寅瑞)
     </h1>
     <p>
-      I am actively seeking new Ph.D. opportunities starting in <strong>2027</strong>.
+      I joined Sun Yat-sen University in <strong>2026</strong> to pursue my Ph.D., advised by Prof. <a target="_blank" href="https://scholar.google.com/citations?user=WQRNvdsAAAAJ&hl=en">Yulan Guo</a>.
       My current research interests focus on world models, with a particular emphasis on physics-constrained approaches.
     </p>
     <p>
@@ -38,6 +38,33 @@ layout: default
 
 <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
 <tbody>
+
+<tr>
+  <td style="padding:1%;width:20%;max-width:20%;vertical-align:middle">
+    <img style="width:100%;max-width:100%" alt="Wander-VAG overview" src="fig/wander-vag.png">
+  </td>
+  <td style="padding:1%;width:80%;max-width:80%">
+    <p>
+      <strong>Wander-VAG: Unified Video-Action-Geometry World Modeling for Causal Panoramic Exploration</strong>
+      <br>
+      <a target="_blank" href="https://scholar.google.com/citations?user=QRoBV_UAAAAJ&hl=en&oi=ao">Dongli Wu</a>,
+      <strong>Yinrui Ren</strong>,
+      Jing Ou,
+      Hongye Hou,
+      <a target="_blank" href="https://scholar.google.com/citations?hl=en&user=rUGoZaMAAAAJ">Tongyan Hua</a>,
+      Xiaobao Wei,
+      <a target="_blank" href="https://scholar.google.com/citations?hl=en&user=YmT29FUAAAAJ">Zhuoxiao Li</a>,
+      <a target="_blank" href="https://scholar.google.com/citations?user=SE267o4AAAAJ&hl=en&oi=ao">Wufan Zhao</a>.
+      <br>
+      AAAI 2027 &nbsp;/&nbsp;
+      <a target="_blank" href="https://arxiv.org/pdf/2612.03099v1">Paper</a>
+    </p>
+    <p>
+      Wander-VAG jointly models panoramic video, camera actions, and scene geometry with a triple-flow Mixture-of-Transformers, enabling coherent 360-degree exploration with either supplied actions or actions generated from the evolving history.
+    </p>
+  </td>
+</tr>
+
 
 <tr>
   <td style="padding:1%;width:20%;max-width:20%;vertical-align:middle">
