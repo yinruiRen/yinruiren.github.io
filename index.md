@@ -10,7 +10,7 @@ layout: default
   </td>
   <td style="padding:1% 0% 1% 1%;width:62%;vertical-align:middle">
     <h1>
-      Yinruiren (任寅瑞)
+      Yinrui Ren (任寅瑞)
     </h1>
     <p>
       I joined Sun Yat-sen University in <strong>2026</strong> to pursue my Ph.D., advised by Prof. <a target="_blank" href="https://scholar.google.com/citations?user=WQRNvdsAAAAJ&hl=en">Yulan Guo</a>.
